@@ -82,19 +82,22 @@
   .claim{font-family:Montserrat;font-weight:900;text-transform:uppercase;font-size:clamp(1.9rem,8.5vw,3rem);line-height:1.02;margin-top:6px}
   .claim-sub{font-family:Montserrat;font-weight:800;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(.95rem,4vw,1.2rem);margin-top:14px;padding-top:14px;border-top:3px solid var(--ink);display:inline-block}
   .event + .event{margin-top:16px}
-  footer{background:#fff;color:#1b1b1b;padding:36px 20px 44px}
+  footer{background:#fff;color:#1b1b1b;padding:28px 20px 30px}
   .sponsors{max-width:960px;margin:0 auto}
-  .sp-label{font-family:Montserrat;font-weight:700;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#6b6b6b;margin:0 0 14px}
-  .sp-group + .sp-group{margin-top:28px}
-  .sp-row{display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center}
-  .sp{display:flex;align-items:center;gap:14px;min-width:0}
-  .sp img{height:72px;width:80px;object-fit:contain;flex:0 0 auto}
+  .sp-label{font-family:Montserrat;font-weight:700;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:#6b6b6b;margin:0 0 10px}
+  .sp-top{padding-bottom:20px;margin-bottom:20px;border-bottom:1px solid #e6e6e6}
+  .sp{display:flex;align-items:center;gap:12px;min-width:0}
+  .sp img{height:72px;width:72px;object-fit:contain;flex:0 0 auto}
   .sp .t{font-family:Montserrat;font-weight:700;font-size:.92rem;line-height:1.25;color:#1b1b1b}
   .sp .t .hl{color:#c9a100;display:block;font-weight:800}
-  .sp .t.comune{font-family:Georgia,'Times New Roman',serif;font-weight:700;text-transform:uppercase;letter-spacing:.02em;font-size:1rem}
-  .sp-sep{width:1px;align-self:stretch;background:#d4d4d4}
-  @media (max-width:560px){.sp-sep{display:none}.sp-row{flex-direction:column;align-items:flex-start}}
-  .credits{max-width:960px;margin:28px auto 0;padding-top:18px;border-top:1px solid #e3e3e3;font-size:.8rem;color:#6b6b6b}
+  .sp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 20px}
+  .sp-grid .sp-group{min-width:0}
+  .sp-grid .sp{gap:8px}
+  .sp-grid .sp img{height:52px;width:auto;max-width:64px}
+  .sp-grid .sp .t{font-size:.74rem;line-height:1.25}
+  .sp-grid .sp .t.comune{font-family:Georgia,'Times New Roman',serif;text-transform:uppercase;font-size:.76rem}
+  .sp-grid img.remax{height:auto;width:100%;max-width:150px}
+  @media (max-width:700px){.sp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
   .butterfly{position:absolute;z-index:1;width:46px;opacity:.95;animation:fly 7s ease-in-out infinite}
   @keyframes fly{0%,100%{transform:translate(0,0) rotate(-8deg)}50%{transform:translate(-10px,-14px) rotate(6deg)}}
   @media (prefers-reduced-motion:reduce){.butterfly{animation:none}html{scroll-behavior:auto}}
@@ -188,7 +191,7 @@
 
 <footer>
   <div class="sponsors">
-    <div class="sp-group">
+    <div class="sp-group sp-top">
       <p class="sp-label">Promosso da</p>
       <div class="sp-row">
         <div class="sp">
@@ -203,45 +206,27 @@
         <a href="https://www.facebook.com/LeoClubItaly/" target="_blank" rel="noopener" aria-label="Facebook Leo Club Italia" title="Facebook Leo Club Italia"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="currentColor"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z"/></svg></a></span></li>
             </ul></div>
         </div>
-        <div class="sp-sep" aria-hidden="true"></div>
-        <div class="sp">
-          <img src="img/cpo.jpg" alt="Comitato Pari Opportunità C.O.A. Chieti" width="339" height="360">
-          <div class="t">Comitato Pari<br>Opportunità<br>Ordine Avvocati<br>Chieti</div>
-        </div>
       </div>
     </div>
-    <div class="sp-group">
-      <p class="sp-label">Con il patrocinio di</p>
-      <div class="sp-row">
-        <div class="sp">
-          <img src="img/chieti-brand.jpg" alt="Chieti – Bella da sempre" width="283" height="360">
-        </div>
-        <div class="sp-sep" aria-hidden="true"></div>
-        <div class="sp">
-          <img src="img/comune-stemma.jpg" alt="Stemma del Comune di Chieti" width="312" height="360">
-          <div class="t comune">Comune<br>di Chieti</div>
-        </div>
+    <div class="sp-grid">
+      <div class="sp-group">
+        <p class="sp-label">In collaborazione con</p>
+        <div class="sp"><img src="img/cpo.jpg" alt="Comitato Pari Opportunità C.O.A. Chieti"><div class="t">Comitato Pari Opportunità<br>Ordine Avvocati Chieti</div></div>
       </div>
-    </div>
-    <div class="sp-group">
-      <p class="sp-label">Murales realizzato da</p>
-      <div class="sp-row">
-        <div class="sp">
-          <img src="img/cmk-lab.jpg" alt="CMK Lab" class="sp-cmk">
-          <div class="t">CMK Lab</div>
-        </div>
+      <div class="sp-group">
+        <p class="sp-label">Con il patrocinio di</p>
+        <div class="sp"><img src="img/chieti-brand.jpg" alt="Chieti – Bella da sempre"><img src="img/comune-stemma.jpg" alt="Stemma del Comune di Chieti"><div class="t comune">Comune<br>di Chieti</div></div>
       </div>
-    </div>
-    <div class="sp-group">
-      <p class="sp-label">Con il contributo di</p>
-      <div class="sp-row">
-        <div class="sp">
-          <img src="img/remax-venere.jpg" alt="RE/MAX Venere" style="width:180px;height:auto">
-        </div>
+      <div class="sp-group">
+        <p class="sp-label">Realizzato da</p>
+        <div class="sp"><img src="img/cmk-lab.jpg" alt="CMK Lab"><div class="t">CMK Lab</div></div>
+      </div>
+      <div class="sp-group">
+        <p class="sp-label">Con il contributo di</p>
+        <div class="sp"><img class="remax" src="img/remax-venere.jpg" alt="RE/MAX Venere"></div>
       </div>
     </div>
   </div>
-  <p class="credits">Lions Club Chieti "I Marrucini" · Lions Club Chieti Host · Leo Club Chieti · Comitato Pari Opportunità dell'Ordine degli Avvocati di Chieti – Con il Patrocinio del Comune di Chieti · Murales realizzato da CMK Lab · Con il contributo di RE/MAX Venere</p>
 </footer>
 
 <script>
