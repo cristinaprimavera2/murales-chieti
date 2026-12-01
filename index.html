@@ -93,13 +93,10 @@
   .sp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 20px}
   .sp-grid .sp-group{min-width:0}
   .sp-grid .sp{gap:8px}
-  .sp-grid .sp img{height:52px;width:auto;max-width:64px}
+  .sp-grid .sp img{height:72px;width:auto;max-width:80px;object-fit:contain}
+  .sp-grid .sp img.remax{max-width:100%}
   .sp-grid .sp .t{font-size:.74rem;line-height:1.25}
   .sp-grid .sp .t.comune{font-family:Georgia,'Times New Roman',serif;text-transform:uppercase;font-size:.76rem}
-  .sp-grid .sp img.cmk{height:80px;max-width:80px}
-  .sp-grid .sp img.cpo{height:72px;max-width:72px}
-  .sp-grid .sp img.chb,.sp-grid .sp img.stm{height:72px;max-width:64px}
-  .sp-grid img.remax{height:auto;width:100%;max-width:150px}
   @media (max-width:700px){.sp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sp-grid .sp-group.g-pat{grid-column:1 / -1}}
   .butterfly{position:absolute;z-index:1;width:46px;opacity:.95;animation:fly 7s ease-in-out infinite}
   @keyframes fly{0%,100%{transform:translate(0,0) rotate(-8deg)}50%{transform:translate(-10px,-14px) rotate(6deg)}}
