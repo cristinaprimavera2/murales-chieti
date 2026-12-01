@@ -99,8 +99,7 @@
   .sp-grid .sp img.cpo{height:72px;max-width:72px}
   .sp-grid .sp img.chb,.sp-grid .sp img.stm{height:72px;max-width:64px}
   .sp-grid img.remax{height:auto;width:100%;max-width:150px}
-  .sp-pat{flex-wrap:wrap}
-  @media (max-width:700px){.sp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sp-pat .t.comune{flex-basis:100%}}
+  @media (max-width:700px){.sp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sp-grid .sp-group.g-pat{grid-column:1 / -1}}
   .butterfly{position:absolute;z-index:1;width:46px;opacity:.95;animation:fly 7s ease-in-out infinite}
   @keyframes fly{0%,100%{transform:translate(0,0) rotate(-8deg)}50%{transform:translate(-10px,-14px) rotate(6deg)}}
   @media (prefers-reduced-motion:reduce){.butterfly{animation:none}html{scroll-behavior:auto}}
@@ -212,11 +211,11 @@
       </div>
     </div>
     <div class="sp-grid">
-      <div class="sp-group">
+      <div class="sp-group g-pat">
         <p class="sp-label">In collaborazione con</p>
         <div class="sp"><img class="cpo" src="img/cpo.jpg" alt="Comitato Pari Opportunità C.O.A. Chieti"><div class="t">Comitato Pari Opportunità<br>Ordine Avvocati Chieti</div></div>
       </div>
-      <div class="sp-group">
+      <div class="sp-group g-pat">
         <p class="sp-label">Con il patrocinio di</p>
         <div class="sp sp-pat"><img class="chb" src="img/chieti-brand.jpg" alt="Chieti – Bella da sempre"><img class="stm" src="img/comune-stemma.jpg" alt="Stemma del Comune di Chieti"><div class="t comune">Comune<br>di Chieti</div></div>
       </div>
