@@ -97,8 +97,10 @@
   .sp-grid .sp .t{font-size:.74rem;line-height:1.25}
   .sp-grid .sp .t.comune{font-family:Georgia,'Times New Roman',serif;text-transform:uppercase;font-size:.76rem}
   .sp-grid .sp img.cpo{height:72px;max-width:72px}
+  .sp-grid .sp img.chb,.sp-grid .sp img.stm{height:72px;max-width:64px}
   .sp-grid img.remax{height:auto;width:100%;max-width:150px}
-  @media (max-width:700px){.sp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .sp-pat{flex-wrap:wrap}
+  @media (max-width:700px){.sp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sp-pat .t.comune{flex-basis:100%}}
   .butterfly{position:absolute;z-index:1;width:46px;opacity:.95;animation:fly 7s ease-in-out infinite}
   @keyframes fly{0%,100%{transform:translate(0,0) rotate(-8deg)}50%{transform:translate(-10px,-14px) rotate(6deg)}}
   @media (prefers-reduced-motion:reduce){.butterfly{animation:none}html{scroll-behavior:auto}}
@@ -216,7 +218,7 @@
       </div>
       <div class="sp-group">
         <p class="sp-label">Con il patrocinio di</p>
-        <div class="sp"><img src="img/chieti-brand.jpg" alt="Chieti – Bella da sempre"><img src="img/comune-stemma.jpg" alt="Stemma del Comune di Chieti"><div class="t comune">Comune<br>di Chieti</div></div>
+        <div class="sp sp-pat"><img class="chb" src="img/chieti-brand.jpg" alt="Chieti – Bella da sempre"><img class="stm" src="img/comune-stemma.jpg" alt="Stemma del Comune di Chieti"><div class="t comune">Comune<br>di Chieti</div></div>
       </div>
       <div class="sp-group">
         <p class="sp-label">Realizzato da</p>
